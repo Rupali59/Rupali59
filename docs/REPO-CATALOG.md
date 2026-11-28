@@ -38,7 +38,7 @@ test files matched on `.test.` `.spec.` `_test.go` `test_*.py`. Visibility from 
 | `PanditPawanKaushik/form-collector` | PRIVATE | 35 | 22 | 22/22 | 0 | 2 | 2026-08-24 | `main` |
 | `Rupali/HIMK` | PRIVATE | 75 | 1 | 1/1 | 0 | 1 | 2026-08-27 | `main` |
 | `Rupali/rupali-varga-charts` | PRIVATE | 30 | 1 | 1/1 | 0 | 1 | 2026-08-27 | `main` |
-| `Motion-Graphics` | PRIVATE | 12 | 2 | 2/2 | 0 | 1 | 2026-08-10 | `main` |
+| `Motion-Graphics` | PRIVATE | 18 | 3 | 0/3 | 0 | 1 | 2026-09-30 | `main` |
 | `Tushar/texts` | PRIVATE | 91 | 3 | 3/3 | 0 | 1 | 2026-08-27 | `main` |
 | `PanditPawanKaushik/SSJK-bot` | PRIVATE | 46 | 13 | 13/13 | 16 | 1 | 2026-08-08 | `main` |
 | `Tushar/.venv/lib/python3.14/site-packages/indic_transliteration/sanscript/schemes/data` | — | 0 | 0 | 0/0 | 0 | 0 |  | `—` |
@@ -113,7 +113,8 @@ Each row states the repo it rests on and the verdict. **ON** = currently on the 
 | `Rupali/Artwork`, `HIMK`, `rupali-varga-charts`, `Interview`, `Kaggle`, `InterviewReady` | personal / dormant / no engineering claim |
 | `PanditPawanKaushik/pawankaushik-web`, `form-collector` | real but thin; 41 and 22 commits, no distinct capability |
 | `Anushka/*`, `Khushboo/*`, `Rishabh/*` | doc husks or coursework |
-| `Motion-Graphics`, `Utility/*` | retired |
+| `Utility/*` | retired |
+| `Motion-Graphics` | dormant, not retired — moved to `Rupali/Experiments/` 2026-09-30, remote live, port 3201 still allocated in `ports.yml` |
 | All `*/propagation` and `*-workspace` roots | state repos, not products |
 | `Divyansh/AuroraV3` beyond blame-confirmed files | 95 of 1,189 commits hers; `replay_backfill/*` is another author's |
 

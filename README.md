@@ -37,14 +37,14 @@ from real failures — built so that tools propose and explain, and a person dec
 
 Open-source tool that keeps files which must agree across many repositories from silently drifting.
 
-- **1,200+ declared file couplings**, with drift derived from file *content* on demand rather than
+- **770+ declared file couplings** (1,380 file pairs once globs expand), with drift derived from file *content* on demand rather than
   from a stored baseline.
 - **Pre-tool hooks** put the matching known hazard in front of an agent before it runs a risky command.
 - **Never edits a downstream file** — it finds and explains, a person approves, and the decision
   lands in an append-only ledger.
 - Every detector ships a `selftest` proving it can fire, because a check that cannot fail reports success.
 
-<sub>**v0.15.41**, released continuously · **283 test files** · Node · ESM · Claude Code plugin API</sub>
+<sub>**v0.20.0**, released continuously · **~400 test files** · Node · ESM · Claude Code plugin API</sub>
 
 ### Manuscript — Claude-assisted editorial plugin for Obsidian
 
@@ -52,7 +52,7 @@ Open-source tool that keeps files which must agree across many repositories from
 - The agent side ships as a **Claude Code plugin with a hook and a skill**, so every request
   carries a stable, versioned instruction set.
 
-<sub>**1.0.0 released** (private) · **210 test files** · second contributor onboarding · TypeScript · Postgres</sub>
+<sub>**1.0.4 released** (private) · **220+ test files** · second contributor onboarding · TypeScript · Postgres</sub>
 
 ### Legacy desktop software revival
 

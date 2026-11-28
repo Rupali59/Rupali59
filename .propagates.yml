@@ -32,6 +32,15 @@ sources:
           (go.work modules, Go files, test files) because the HTML was copied
           from the README once and neither side could see the other after that
         kind: prose
+      # ADDED 2026-11-28 with the Astro site, now its own repo Rupali59/rupali-site, cloned at
+      # ../rupali-site. `.propagates-cross.yml` is retired (propagate#117), and a workspace-level
+      # sidecar cannot evaluate this edge (README.md is not tracked by the workspace repo:
+      # NOT_PRESENT_ON_REF), so it is declared here, in the sidecar of the repo that holds the source.
+      - path: ../rupali-site/src/data/profile.ts
+        why: >-
+          the site restates the profile README's claims; a figure changed in one
+          must change in the other
+        kind: prose
 
 # ADDED 2026-08-29, and it is the same failure one directory down.
 # The block above records three descriptions of one career that diverged

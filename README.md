@@ -3,7 +3,7 @@
 # Rupali Bhatnagar
 
 **Senior Software Engineer · AI-assisted engineering**<br>
-India · open to relocation
+India · remote
 
 [Website](https://rupali-bhatnagar.pages.dev) ·
 [Résumé (PDF)](resume/Rupali_Bhatnagar_Resume.pdf) ·
@@ -282,7 +282,7 @@ freeCodeCamp (2020) · Git Essential Training, LinkedIn Learning (2020)
 
 <div align="center">
 
-**Open to senior software engineering roles with an AI focus** — remote or on-site.<br>
+**Open to senior software engineering roles with an AI focus** — remote.<br>
 [Email me](mailto:rupalibhatnagar0509@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rupali-bhatnagar-b4864957/)
 
 </div>

@@ -5,6 +5,7 @@
 **Senior Software Engineer · AI-assisted engineering**<br>
 India · open to relocation
 
+[Website](https://rupali-bhatnagar.pages.dev) ·
 [Résumé (PDF)](resume/Rupali_Bhatnagar_Resume.pdf) ·
 [LinkedIn](https://www.linkedin.com/in/rupali-bhatnagar-b4864957/) ·
 [g.dev/rupali59](https://g.dev/rupali59) ·
